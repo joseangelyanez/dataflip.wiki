@@ -1,6 +1,6 @@
 ###Why Dataflip?
 
-Dataflip is a tool that reads a configuration file (`dataflip.json`) that contains definitions about stored procedures in a database and generates the code necessary to execute them. As opposed to many ORM's, Dataflip will only operate on Stored Procedures and will write a readable and understandable code to execute them, this will force an application to have most of its logic in the database leading to better design and more DBA-friendly queries.
+Dataflip is a tool that reads a configuration file (`dataflip.json`) that contains definitions about stored procedures in a database and generates the necessary code to execute them. As opposed to many ORM's, Dataflip will only operate on Stored Procedures and will write a readable and understandable code to execute them, this will force an application to have most of its logic in the database leading to better design and more DBA-friendly queries.
 
 > 
 Dataflip will not generate code to define Entities, instead it generates code to define the execution of a stored procedure, its results and parameters.
